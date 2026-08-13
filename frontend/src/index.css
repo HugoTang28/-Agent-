@@ -1,0 +1,32 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* 让 Ant Design Tabs 内容区占满父容器高度 */
+.full-height-tabs {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.full-height-tabs > .ant-tabs-nav {
+  flex-shrink: 0;
+}
+
+.full-height-tabs > .ant-tabs-content-holder {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.full-height-tabs .ant-tabs-content,
+.full-height-tabs .ant-tabs-tabpane {
+  height: 100%;
+}
+
+.full-height-tabs .ant-tabs-tabpane {
+  display: flex;
+  flex-direction: column;
+}
